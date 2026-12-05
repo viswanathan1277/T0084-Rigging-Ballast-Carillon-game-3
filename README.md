@@ -22,3 +22,19 @@ Each chord accepts its three distinct notes in any order. A wrong three-note phr
 
 ## Project
 The game is implemented in a single HTML5 Canvas/JavaScript page with DOM controls and HUD feedback. See `docs/` for controls, level design, architecture, puzzle strategy, accessibility notes, troubleshooting, security notes, and a manual test plan.
+
+## Project files
+
+The browser game is split into three standalone files:
+
+- `index.html` — page structure and game controls
+- `style.css` — responsive underwater-console interface
+- `script.js` — canvas rendering, puzzle rules, input, and game state
+
+## Run locally
+
+Open `index.html` in a modern browser. No build step or package installation is required.
+
+## Controls
+
+Use the on-screen controls or the keyboard controls shown in the game. The game remains a client-side project and can be hosted with GitHub Pages.
